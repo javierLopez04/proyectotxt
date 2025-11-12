@@ -8,8 +8,14 @@ package modelo;
  *
  * @author MI COMPU
  */
-public class Producto {
 
+public class Producto {
+    Cliente cliente;
+    //LISTAR PRODUCTOS A VENDER
+      int cantidad;
+    String fecha_venta;
+    double precioTotal;
+    
     String codigo;
     String nombre;
     double precio;

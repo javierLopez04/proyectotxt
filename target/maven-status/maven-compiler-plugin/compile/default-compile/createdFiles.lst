@@ -1,8 +1,12 @@
+modelo\GestionarUsuarios.class
+modelo\Medicamento.class
+modelo\GestionarMedicamentos.class
+servlets\UsuarioServlet.class
 servlets\MedicamentoServlet.class
 modelo\Cliente.class
 modelo\Producto.class
-modelo\Medicamento.class
+servlets\VentaServlet.class
 com\mycompany\javaweb\resources\JakartaEE10Resource.class
-modelo\GestionarMedicamentos.class
 com\mycompany\javaweb\JakartaRestConfiguration.class
+modelo\Usuario.class
 servlets\ProductoServlet.class

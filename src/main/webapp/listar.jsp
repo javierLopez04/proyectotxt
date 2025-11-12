@@ -60,7 +60,7 @@
                 }
             } else {
             %>
-            <tr><td colspan="7" class="text-center">No hay medicamentos registrados.</td></tr>
+            <tr><td colspan="7" class="text-center">No hay medicamentos registrados</td></tr>
             <% }%>
         </tbody>
     </table>

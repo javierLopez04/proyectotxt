@@ -1,0 +1,8 @@
+
+Fecha: 2025-11-11
+Usuario: Javier (av@gmail.com)
+Medicamento: ampicilina
+Cantidad: 4
+Precio unitario: 1000.0
+Total: 4000.0
+--------------------------------------------------------

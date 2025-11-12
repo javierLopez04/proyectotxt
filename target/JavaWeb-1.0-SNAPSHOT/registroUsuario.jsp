@@ -11,9 +11,9 @@
         <div class="container mt-5"> 
             <h2 class="text-center mb-4">Registro de Usuario</h2> 
 
-            <form method="get" action="" enctype="multipart/form-data" class="mx-auto" style="max-width: 600px;"> 
+            <form method="post" action="ServletUsuarios" enctype="multipart/form-data" class="mx-auto" style="max-width: 600px;"> 
 
-                <input type="hidden" name="action" value="registrar">
+                <input type="hidden" name="accion" value="registrar">
 
                 <div class="form-group mb-3">
                     <label>Identificacion</label>
@@ -22,22 +22,22 @@
 
                 <div class="form-group mb-3">
                     <label>Nombre</label>
-                    <input type="text" class="form-control" name="name" placeholder="Nombre" required>
+                    <input type="text" class="form-control" name="nombre" placeholder="Nombre" required>
                 </div>
 
                 <div class="form-group mb-3">
                     <label>Edad</label>
-                    <input type="number" class="form-control" name="age" placeholder="Edad" required>
+                    <input type="number" class="form-control" name="edad" placeholder="Edad" required>
                 </div>
 
                 <div class="form-group mb-3">
                     <label>Correo</label>
-                    <input type="email" class="form-control" name="email" placeholder="Correo" required>
+                    <input type="email" class="form-control" name="correo" placeholder="Correo" required>
                 </div>
 
                 <div class="form-group mb-3">
                     <label>Tipo de Usuario</label>
-                    <select class="form-control" name="user_type">
+                    <select class="form-control" name="tipo" required>
                         <option value="Administrador">Administrador</option>
                         <option value="Empleado">Empleado</option>
                         <option value="Cliente">Cliente</option>
@@ -46,12 +46,12 @@
 
                 <div class="form-group mb-3">
                     <label>Direccion</label>
-                    <input type="text" class="form-control" name="address" placeholder="Direccion" required>
+                    <input type="text" class="form-control" name="direccion" placeholder="Direccion" required>
                 </div>
 
                 <div class="form-group mb-3">
                     <label for="password">Contraseña</label>
-                    <input type="password" class="form-control" name="password" required>
+                    <input type="password" class="form-control" name="contrasena" required>
                 </div>
 
                 <div class="form-group mb-4">
@@ -61,7 +61,7 @@
 
                 <div class="d-flex justify-content-between">
                     <button type="submit" class="btn btn-primary">Registrar</button>
-                    <a href="registroUsuario.jsp" class="btn btn-secondary">Ver Registros Guardados</a>
+                    <a href="login.jsp" class="btn btn-secondary">Volver al Login</a>
                 </div>
             </form>
 
@@ -71,14 +71,14 @@
             <div class="alert alert-secondary text-center" role="alert">
                 <%
                     String identificacion = request.getParameter("id");
-                    String nombre = request.getParameter("name");
-                    String tipoUsuario = request.getParameter("user_type");
+                    String nombre = request.getParameter("nombre");
+                    String tipoUsuario = request.getParameter("tipo");
 
                     if (nombre != null && tipoUsuario != null) {
                         String saludo = "Su nombre es " + nombre + " y su rol es " + tipoUsuario;
                         out.print(saludo);
                     } else {
-                        out.print("Complete el formulario y presione 'Registrar'");
+                        out.print("Complete el formulario y presione Registrar");
                     }
                 %>
             </div>

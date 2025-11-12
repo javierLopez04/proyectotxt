@@ -12,7 +12,7 @@
         <input type="hidden" name="action" value="actualizar">
 
         <div class="mb-3">
-            <label class="form-label">Código</label>
+            <label class="form-label">Codigo</label>
             <input type="text" name="codigo" class="form-control" value="<%= medicamento.getCodigo()%>" readonly>
         </div>
 
@@ -46,4 +46,4 @@
     </form>
 </div>
 
-<%@include file="lib/footer.jsp" %>
+<%@include file="lib/footer.jsp" %> 

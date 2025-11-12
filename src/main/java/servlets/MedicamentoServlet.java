@@ -23,6 +23,12 @@ import modelo.Medicamento;
 public class MedicamentoServlet extends HttpServlet {
 
     GestionarMedicamentos gestor = new GestionarMedicamentos();
+     @Override
+    public void init() throws ServletException {
+        String ruta = getServletContext().getRealPath("/data/medicamentos.txt");
+        gestor = new GestionarMedicamentos(ruta);
+    }
+
 
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response)
